@@ -372,6 +372,7 @@ function gtag_report_conversion(url) {
     ]
   }
   </script>
+<script src="/rq-source.js" defer></script>
 </head>
 <body>
 <!-- Skip to main content (visible only on keyboard focus) -->
@@ -821,6 +822,9 @@ function gtag_report_conversion(url) {
         payload={name:body.name,email:body.email,phone:body.phone||'(not given)',preferred_contact:body.preferred==='phone'?'Phone':'Email',
           topic:body.topic||'(none)',accounts_today:where,message:body.message||'(none)',page:body.page,
           _subject:'Website inquiry: '+body.name+(body.topic?' ('+body.topic+')':''),_gotcha:body.company_website};
+        // How this visitor reached the site (rq-source.js): first page, sending site, campaign, ad click.
+        var src=null;try{src=window.rqSource&&window.rqSource();}catch(x){}
+        ['first_page','came_from','campaign','ad_click','first_seen','this_visit'].forEach(function(k){payload[k]=src?src[k]:'(not captured)';});
       }
     }
     if(!payload){location.href='thank-you';return;}
