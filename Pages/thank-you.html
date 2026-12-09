@@ -44,7 +44,12 @@
       // Start analytics now so the Google Ads "Contact form submitted" conversion (this page loading)
       // is recorded even if they close the page without touching it.
       try {
-        if (sessionStorage.getItem('rq_lead') === '1') { sessionStorage.removeItem('rq_lead'); start(); }
+        if (sessionStorage.getItem('rq_lead') === '1') {
+          sessionStorage.removeItem('rq_lead');
+          start();
+          // One lead event per completed form, sent from the page every successful submit lands on.
+          gtag('event', 'generate_lead', {form_name: 'contact'});
+        }
       } catch (x) {}
     })();
   }
