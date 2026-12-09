@@ -833,8 +833,8 @@ function gtag_report_conversion(url) {
         var done=false;function go(){if(!done){done=true;location.href='thank-you';}}
         // Tell the thank-you page this visit is a real, completed form so it can record the lead right away.
         try{sessionStorage.setItem('rq_lead','1');}catch(x){}
-        try{gtag('event','generate_lead',{form_name:'contact',event_callback:go});}catch(x){}
-        setTimeout(go,800);
+        // The generate_lead event is sent from the thank-you page, so it is not lost when this page navigates away.
+        go();
       })
       .catch(function(){fail('Your message didn&rsquo;t go through.');});
   });
