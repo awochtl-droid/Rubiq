@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-15PBEWL3XZ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    // Don't count automated browsers (scanners, crawlers) or preview/test hosts.
+    window.__rqNoTrack = (function () {
+      try {
+        if (navigator.webdriver === true) return true;
+        if (!/(^|\.)rubiqfinancial\.com$/.test(location.hostname)) return true;
+        // Crawlers, headless browsers and page-speed testers that announce themselves
+        if (/HeadlessChrome|PhantomJS|Lighthouse|PageSpeed|GTmetrix|[a-z]bot\/|crawler|spider|Slurp/i.test(navigator.userAgent || '')) return true;
+        // Linux desktops (not Android): in our analytics these are almost all data-center scanners
+        if (/Linux/.test(navigator.userAgent || '') && !/Android/.test(navigator.userAgent || '')) return true;
+        // Screen sizes seen only from data-center bots in our analytics
+        var r = screen.width + 'x' + screen.height;
+        if (r === '800x600' || r === '1280x1200' || r === '1024x1024' || r === '1366x1366' || r === '4096x1152' || r === '3438x1934') return true;
+        return false;
+      } catch (e) { return false; }
+    })();
+    if (!window.__rqNoTrack) {
+    // Start analytics only after a real person interacts (mouse, touch, scroll, key).
+    // Email link scanners (e.g. Microsoft Safe Links, running in data centers) open pages
+    // and follow links but never interact, so they were inflating sessions and
+    // Schedule-a-call clicks.
+    (function () {
+      var started = false;
+      var evts = ['pointermove', 'pointerdown', 'touchstart', 'wheel', 'keydown'];
+      function start(e) {
+        if (started || (e && e.isTrusted === false)) return;
+        // Browsers fire a pointermove on load when the cursor sits over the page; require real movement.
+        if (e && e.type === 'pointermove' && !e.movementX && !e.movementY) return;
+        started = true;
+        evts.forEach(function (t) { window.removeEventListener(t, start, true); });
+        gtag('config', 'G-15PBEWL3XZ');
+        gtag('config', 'AW-18023805978');
+      }
+      evts.forEach(function (t) { window.addEventListener(t, start, { capture: true, passive: true }); });
+    })();
+  }
+    function gtag_report_conversion(url) {
+      if (window.__rqNoTrack) { if (typeof url !== 'undefined') window.location = url; return false; }
+      // If analytics is blocked or slow, still open the link.
+      setTimeout(function () { if (typeof url !== 'undefined') window.location = url; }, 1000);
+      var callback = function () { if (typeof url !== 'undefined') window.location = url; };
+      gtag('event', 'conversion', {'send_to':'AW-18023805978/PYr9CKmg9qccEJrotZJD','value':1.0,'currency':'USD','event_callback':callback});
+      gtag('event', 'conversion', {'send_to':'AW-18023805978/sQ2MCNuQ0agcEJrotZJD','event_callback':callback});
+      return false;
+    }
+  </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IRMAA 2027 Brackets: Medicare Premiums &amp; Planning | Rubiq</title>
+  <meta name="description" content="2027 IRMAA brackets from CMS: Part B and Part D surcharges by income, the two-year lookback, a bracket checker, and ways to manage a high-income year." />
+  <link rel="canonical" href="https://www.rubiqfinancial.com/Pages/irmaa-planning" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Rubiq Financial Partners" />
+  <meta property="og:title" content="IRMAA 2027 Brackets: Medicare Premiums &amp; Planning | Rubiq" />
+  <meta property="og:description" content="The official 2027 IRMAA brackets, which year's income counts, and how Roth conversions, sales and option exercises can push you into a higher Medicare premium." />
+  <meta property="og:url" content="https://www.rubiqfinancial.com/Pages/irmaa-planning" />
+  <meta property="og:image" content="https://www.rubiqfinancial.com/Media/og-social.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="IRMAA 2027 Brackets: Medicare Premiums &amp; Planning | Rubiq" />
+  <meta name="twitter:description" content="The official 2027 IRMAA brackets, which year's income counts, and how Roth conversions, sales and option exercises can push you into a higher Medicare premium." />
+  <meta name="twitter:image" content="https://www.rubiqfinancial.com/Media/og-social.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="../favicon-32x32.png" type="image/png" sizes="32x32" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    *,*::before,*::after{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;font-family:Inter,system-ui,sans-serif;color:#1C2D44}
+    .nav-blur{backdrop-filter:blur(16px) saturate(180%);-webkit-backdrop-filter:blur(16px) saturate(180%)}
+    .nav-link{font-size:.8125rem;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:rgba(255,255,255,.8);text-decoration:none}
+    .nav-link:hover,.nav-link:focus-visible{color:#D4AE6A}
+    a:focus-visible,button:focus-visible{outline:3px solid #D4AE6A;outline-offset:3px}
+    .focus-link{transition:color .18s ease,filter .18s ease,transform .18s ease}
+    .focus-link:hover{filter:brightness(.96)}
+    .focus-link:active{transform:translateY(1px)}
+    .content h2{font-family:"Playfair Display",Georgia,serif;font-size:clamp(1.5rem,3vw,2rem);line-height:1.2;color:#0F1724;margin:3rem 0 1rem;letter-spacing:-.02em}
+    .content h3{font-family:"Playfair Display",Georgia,serif;font-size:1.2rem;line-height:1.3;color:#0F1724;margin:1.75rem 0 .6rem}
+    .content p,.content li{font-size:.975rem;line-height:1.8;color:#405168;font-weight:300}
+    .content p{margin:0 0 1.1rem}
+    .content ul,.content ol{padding-left:1.25rem;margin:.5rem 0 1.5rem}
+    .content ul{list-style:disc}
+    .content ol{list-style:decimal}
+    .content li{padding-left:.25rem;margin:.35rem 0}
+    .content a{color:#1A5EA8;text-decoration:underline;text-underline-offset:3px}
+    .content a:hover{color:#133F73;text-decoration-thickness:2px}
+    .option-label{font-size:.68rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#9E7A32}
+    .faq-item{padding:1.25rem 0;border-bottom:1px solid rgba(44,62,85,.12)}
+    .faq-item h3{margin:0 0 .5rem}
+    .answer-box{background:white;border:1px solid rgba(26,94,168,.14);border-radius:10px;padding:1.6rem 1.6rem 1.2rem;margin:0 0 2.25rem;box-shadow:0 8px 24px rgba(15,23,36,.04)}
+    .warn-box{background:white;border:1px solid rgba(196,154,90,.35);border-left:3px solid #C49A5A;border-radius:0 10px 10px 0;padding:1.3rem 1.5rem;margin:1.25rem 0 1.75rem}
+    .data-table{width:100%;border-collapse:collapse;margin:0 0 1rem;background:white;border:1px solid rgba(26,94,168,.12)}
+    .data-table th,.data-table td{text-align:left;vertical-align:top;padding:.65rem .8rem;border-bottom:1px solid rgba(26,94,168,.08);font-size:.9rem;line-height:1.55}
+    .data-table thead th{background:rgba(26,94,168,.04);color:#0F1724;font-weight:600}
+    .data-table td{color:#405168;font-weight:300}
+    .data-table td.num,.data-table th.num{text-align:right;white-space:nowrap}
+    .data-table tr:last-child td{border-bottom:none}
+    .table-note{font-size:.8125rem!important;line-height:1.6!important;color:#5A6B82!important}
+    .compare-wrap{margin:1.25rem 0 1rem;border:1px solid rgba(26,94,168,.12);border-radius:10px;background:white;overflow:hidden}
+    .compare{width:100%;border-collapse:collapse}
+    .compare th,.compare td{text-align:left;vertical-align:top;padding:.75rem .85rem;border-bottom:1px solid rgba(26,94,168,.08);font-size:.875rem;line-height:1.55}
+    .compare thead th{background:rgba(26,94,168,.04);color:#0F1724;font-weight:600}
+    .compare tbody th{color:#0F1724;font-weight:600;width:26%}
+    .compare td{color:#405168;font-weight:300}
+    .compare tr:last-child th,.compare tr:last-child td{border-bottom:none}
+    @media(max-width:639px){
+      .answer-box{padding:1.2rem 1rem 1rem}
+      .data-table th,.data-table td{padding:.55rem .45rem;font-size:.84rem}
+      .compare thead{display:none}
+      .compare tbody tr{display:block;padding:.9rem 1rem;border-bottom:1px solid rgba(26,94,168,.08)}
+      .compare tbody tr:last-child{border-bottom:none}
+      .compare tbody th,.compare tbody td{display:block;width:auto;border:0;padding:.15rem 0}
+      .compare tbody th{margin-bottom:.35rem}
+      .compare td::before{content:attr(data-label);display:block;font-size:.68rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#9E7A32;margin-top:.35rem}
+    }
+    .focus-link:focus-visible{outline:3px solid #D4AE6A;outline-offset:3px}
+    #mobile-menu{display:none}
+    @media(max-width:767px){#mobile-menu.open{display:flex}}
+    .skip-link:focus-visible{top:0!important}
+      /* IRMAA checker */
+    .checker{background:white;border:1px solid rgba(26,94,168,.16);border-radius:12px;padding:1.6rem;margin:1.25rem 0 1.5rem;box-shadow:0 1px 2px rgba(15,23,36,.04),0 14px 36px rgba(19,63,115,.08)}
+    .checker fieldset{border:0;padding:0;margin:0 0 1.1rem}
+    .checker legend,.checker label.lbl{display:block;font-size:.8125rem;font-weight:600;color:#0F1724;margin:0 0 .45rem;padding:0}
+    .checker .opts{display:flex;flex-wrap:wrap;gap:.5rem}
+    .checker .opt{position:relative}
+    .checker .opt input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+    .checker .opt span{display:block;padding:.6rem .95rem;border:1px solid rgba(26,94,168,.28);border-radius:6px;font-size:.875rem;color:#405168;background:#FAF8F4;transition:background-color .18s ease,border-color .18s ease}
+    .checker .opt input:hover+span{border-color:#1A5EA8}
+    .checker .opt input:checked+span{background:#133F73;border-color:#133F73;color:white}
+    .checker .opt input:focus-visible+span{outline:3px solid #D4AE6A;outline-offset:2px}
+    .checker .opt input:active+span{transform:translateY(1px)}
+    .checker .row2{display:grid;grid-template-columns:1fr;gap:1rem;margin:0 0 1.1rem}
+    @media(min-width:640px){.checker .row2{grid-template-columns:1.3fr 1fr}}
+    .checker .money{position:relative}
+    .checker .money b{position:absolute;left:.85rem;top:50%;transform:translateY(-50%);color:#5A6B82;font-weight:500}
+    .checker input[type=text],.checker select{width:100%;font:400 1rem Inter,system-ui,sans-serif;color:#0F1724;border:1px solid rgba(26,94,168,.28);border-radius:6px;padding:.7rem .85rem;background:white}
+    .checker input[type=text]{padding-left:1.7rem}
+    .checker input[type=text]:focus-visible,.checker select:focus-visible{outline:3px solid #D4AE6A;outline-offset:2px;border-color:#1A5EA8}
+    .checker .chk{display:flex;gap:.6rem;align-items:center;font-size:.9rem;color:#405168;margin:0 0 .25rem}
+    .checker .chk input{width:1.1rem;height:1.1rem;accent-color:#133F73}
+    .checker .help{font-size:.78rem;color:#5A6B82;margin:.35rem 0 0;line-height:1.5}
+    .result{border-top:1px solid rgba(44,62,85,.12);margin-top:1.25rem;padding-top:1.25rem}
+    .result .big{font-family:"Playfair Display",Georgia,serif;font-size:clamp(1.5rem,3.4vw,2.1rem);line-height:1.15;letter-spacing:-.03em;color:#0F1724;margin:0 0 .35rem}
+    .result .sub{font-size:.95rem;line-height:1.7;color:#405168;margin:0 0 1rem}
+    .result dl{display:grid;grid-template-columns:1fr auto;gap:.35rem 1rem;margin:0 0 1rem;font-size:.9rem}
+    .result dt{color:#405168;font-weight:300}
+    .result dd{margin:0;text-align:right;font-weight:600;color:#0F1724;white-space:nowrap}
+    .distance{display:grid;grid-template-columns:1fr;gap:.6rem;margin:0 0 1.1rem}
+    @media(min-width:640px){.distance{grid-template-columns:1fr 1fr}}
+    .distance div{background:#FAF8F4;border:1px solid rgba(196,154,90,.35);border-radius:8px;padding:.8rem .95rem;font-size:.875rem;line-height:1.55;color:#405168}
+    .distance strong{display:block;font-size:1.05rem;color:#0F1724;font-weight:600}
+    .ladder{list-style:none!important;padding:0!important;margin:0!important;border:1px solid rgba(26,94,168,.14);border-radius:8px;overflow:hidden}
+    .ladder li{display:flex;justify-content:space-between;gap:1rem;align-items:baseline;margin:0!important;padding:.6rem .9rem .6rem .75rem!important;border-left:4px solid transparent;border-bottom:1px solid rgba(26,94,168,.08);font-size:.86rem!important;line-height:1.5!important;color:#405168;background:white}
+    .ladder li:last-child{border-bottom:0}
+    .ladder li[aria-current="true"]{border-left-color:#C49A5A;background:#FAF8F4;color:#0F1724;font-weight:600}
+    .ladder .tag{display:inline-block;margin-left:.5rem;font-size:.66rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#9E7A32}
+    .ladder .amt{white-space:nowrap}
+    @media(max-width:639px){.ladder li{flex-direction:column;gap:.1rem}}
+    @media(prefers-reduced-motion:reduce){.checker .opt span{transition:none}}
+
+    .tbl-scroll{overflow-x:auto;margin:0 0 1rem}
+    .tbl-scroll .data-table{margin:0}
+    @media(min-width:720px){.data-table.stack td{font-size:.85rem}.data-table.stack td:not(.num){white-space:nowrap}.data-table.stack th{font-size:.82rem;line-height:1.35}.data-table.stack thead th.num{white-space:normal;vertical-align:bottom}.data-table.stack th,.data-table.stack td{padding-left:.6rem;padding-right:.6rem}}
+    /* Stack wide tables on phones */
+    @media(max-width:719px){
+      .data-table.stack thead{display:none}
+      .data-table.stack tbody tr{display:block;padding:.85rem .75rem;border-bottom:1px solid rgba(26,94,168,.1)}
+      .data-table.stack tbody tr:last-child{border-bottom:0}
+      .data-table.stack td{display:flex;justify-content:space-between;gap:1rem;border:0!important;padding:.22rem 0!important;text-align:right!important;white-space:normal!important}
+      .data-table.stack td::before{content:attr(data-label);flex-shrink:0;text-align:left;color:#9E7A32;font-size:.68rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding-top:.15rem}
+    }
+
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "IRMAA Planning: How One High-Income Year Raises Your Medicare Premiums",
+    "description": "An educational guide to the income-related monthly adjustment amount: the official 2027 Medicare Part B and Part D brackets, the two-year lookback, what income counts, the one-dollar cliff, ways to manage a high-income year, and how to appeal.",
+    "url": "https://www.rubiqfinancial.com/Pages/irmaa-planning",
+    "datePublished": "2026-12-11",
+    "dateModified": "2026-12-11",
+    "author": {"@type": "Organization", "name": "Rubiq Financial Partners"},
+    "publisher": {"@id": "https://www.rubiqfinancial.com/#organization"},
+    "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.rubiqfinancial.com/Pages/irmaa-planning"}
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.rubiqfinancial.com/"},
+      {"@type": "ListItem", "position": 2, "name": "Resources", "item": "https://www.rubiqfinancial.com/Pages/insights"},
+      {"@type": "ListItem", "position": 3, "name": "IRMAA Planning", "item": "https://www.rubiqfinancial.com/Pages/irmaa-planning"}
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is IRMAA?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "IRMAA stands for income-related monthly adjustment amount. It is an extra charge added to your Medicare Part B premium and your Part D drug plan premium if your modified adjusted gross income is above set thresholds. CMS says roughly 9% of people with Part B pay it. The thresholds are adjusted each year."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What are the 2027 IRMAA brackets?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "For 2027, IRMAA starts when 2025 modified adjusted gross income is above $112,000 on an individual return or above $224,000 on a joint return. The standard Part B premium is $209.40 a month. The highest bracket, at $500,000 or more for individuals and $750,000 or more for joint filers, pays $711.80 a month for Part B plus a $96.40 Part D surcharge. The full table is on this page and comes from the CMS fact sheet released November 17, 2026."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which year's income sets my 2027 Medicare premiums?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Your 2025 tax return. Social Security generally uses the most recent return the IRS has provided, which is usually from two years earlier. By the same rule, your 2026 income sets your 2028 premiums, and your 2027 income sets your 2029 premiums. In your first year on Medicare, usually the year you turn 65, the premium is based on income from age 63."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is IRMAA a cliff or does it phase in?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It is a cliff. Each bracket is a flat surcharge, so one dollar of income over a threshold moves you into the next bracket for the whole year. That is why a Roth conversion, a business sale, or an option exercise that lands a few thousand dollars over a line can cost far more in premiums than the dollars over the line would suggest."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What income counts toward IRMAA?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Modified adjusted gross income for IRMAA is your adjusted gross income plus tax-exempt interest. That includes Roth conversions, capital gains from selling stock, real estate, or a business, required minimum distributions, pensions, interest and dividends, and exercised stock options. Municipal bond interest counts even though it is federally tax-exempt. Qualified Roth withdrawals do not count."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does a donor-advised fund lower my IRMAA?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Usually not directly. IRMAA looks at adjusted gross income, and an itemized charitable deduction is taken after that line, so it does not lower it. Two charitable moves can help: a qualified charitable distribution from an IRA, which is generally available from age 70½ and keeps that money out of adjusted gross income, and giving appreciated stock instead of selling it, which keeps the gain from being reported at all."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I appeal an IRMAA decision?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. If your income dropped because of a life-changing event, such as retirement or reduced work hours, marriage, divorce, or the death of a spouse, you can ask Social Security to use a more recent year's income by filing Form SSA-44. If you believe Social Security used the wrong income or tax year, you can request a reconsideration. Bring documents that show your actual income."
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a href="#main-content" class="focus-link skip-link" style="position:absolute;top:-100px;left:1rem;z-index:100;background:#C49A5A;color:#0F1724;padding:.75rem 1rem;font-weight:600">Skip to content</a>
+  <nav class="fixed top-0 left-0 right-0 z-50 nav-blur" style="background:rgba(15,23,36,.94);border-bottom:1px solid rgba(255,255,255,.08)">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10 flex items-center justify-between" style="height:72px">
+      <a href="../" aria-label="Rubiq Financial Partners home"><img src="../Brand_assets/Rubiq Financial Partners Logo - FINAL2 - Vertical -White.png" alt="Rubiq Financial Partners" width="240" height="44" style="height:44px;width:auto" /></a>
+      <div class="hidden md:flex items-center gap-8">
+        <a href="our-capabilities" class="nav-link">Capabilities</a><a href="our-clients" class="nav-link">Clients</a><a href="our-team" class="nav-link">Team</a><a href="insights" class="nav-link">Resources</a><a href="fee-structure" class="nav-link">Fees</a>
+      </div>
+      <a class="hidden md:inline-flex focus-link" href="contact" onclick="return gtag_report_conversion(this.href)" style="background:#C49A5A;color:#0F1724;padding:.7rem 1.1rem;border-radius:4px;text-decoration:none;font-size:.75rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase">Schedule a Call</a>
+      <button class="md:hidden focus-link" type="button" aria-label="Toggle navigation" aria-expanded="false" onclick="var m=document.getElementById('mobile-menu');m.classList.toggle('open');this.setAttribute('aria-expanded',m.classList.contains('open'))" style="color:white;background:none;border:0;padding:.6rem;font-size:1.35rem">☰</button>
+    </div>
+    <div id="mobile-menu" style="background:#0F1724;padding:0 1.5rem 1.25rem;flex-direction:column">
+      <a href="our-capabilities" class="nav-link" style="padding:.8rem 0">Capabilities</a><a href="our-clients" class="nav-link" style="padding:.8rem 0">Clients</a><a href="our-team" class="nav-link" style="padding:.8rem 0">Team</a><a href="insights" class="nav-link" style="padding:.8rem 0">Resources</a><a href="fee-structure" class="nav-link" style="padding:.8rem 0">Fees</a>
+    </div>
+  </nav>
+
+  <header style="margin-top:72px;padding:5.5rem 0 4.5rem;background:radial-gradient(ellipse at 82% 5%,rgba(196,154,90,.18),transparent 38%),linear-gradient(150deg,#0F1724 0%,#133F73 62%,#1A5EA8 100%);color:white">
+    <div class="max-w-5xl mx-auto px-6 lg:px-10">
+      <a href="insights" class="focus-link" style="display:inline-block;color:rgba(255,255,255,.65);font-size:.75rem;text-decoration:none;margin-bottom:1.6rem">← All Resources</a>
+      <p style="font-size:.7rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#D4AE6A;margin:0 0 1rem">Retirement Planning</p>
+      <h1 style="max-width:880px;font-family:'Playfair Display',Georgia,serif;font-size:clamp(2.35rem,5vw,4.25rem);line-height:1.08;letter-spacing:-.035em;margin:0 0 1.25rem">IRMAA Planning: How One High-Income Year Raises Your Medicare Premiums</h1>
+      <p style="max-width:720px;color:rgba(255,255,255,.77);font-size:1.08rem;font-weight:300;line-height:1.8;margin:0">Medicare charges higher-income households more for Part B and Part D, using your tax return from two years earlier. Here are the official 2027 brackets, a checker for your own number, and the moves that keep a one-time spike from costing you for a full year.</p>
+    </div>
+  </header>
+
+  <main id="main-content" class="content">
+    <section style="background:#FAF8F4;padding:3.5rem 0">
+      <div class="max-w-6xl mx-auto px-6 lg:px-10 grid grid-cols-1 lg:grid-cols-3 gap-10">
+        <article class="lg:col-span-2">
+
+          <div class="answer-box">
+            <p class="option-label" style="margin:0 0 .5rem">The short answer</p>
+            <p style="font-size:1.05rem;line-height:1.75;color:#1C2D44;font-weight:400">For 2027, Medicare adds a surcharge once your <strong style="font-weight:600">2025 modified adjusted gross income</strong> is above <strong style="font-weight:600">$112,000</strong> (individual return) or <strong style="font-weight:600">$224,000</strong> (joint return). The standard Part B premium is <strong style="font-weight:600">$209.40 a month</strong>. The top bracket pays <strong style="font-weight:600">$711.80</strong> plus a <strong style="font-weight:600">$96.40</strong> Part D surcharge. It is a cliff: one dollar over a line moves you up a full bracket.</p>
+            <div class="tbl-scroll"><table class="data-table stack">
+              <thead><tr><th>Individual return</th><th>Joint return</th><th class="num">Part B per month</th><th class="num">Part D add-on per month</th><th class="num">Extra per person per year</th></tr></thead>
+              <tbody>
+                <tr><td data-label="Individual return">$112,000 or less</td><td data-label="Joint return">$224,000 or less</td><td class="num" data-label="Part B total / month">$209.40</td><td class="num" data-label="Part D add-on / month">$0.00</td><td class="num" data-label="Extra per person / year">$0.00</td></tr>
+                <tr><td data-label="Individual return">$112,001 to $141,000</td><td data-label="Joint return">$224,001 to $282,000</td><td class="num" data-label="Part B total / month">$293.10</td><td class="num" data-label="Part D add-on / month">+$15.40</td><td class="num" data-label="Extra per person / year">$1,189.20</td></tr>
+                <tr><td data-label="Individual return">$141,001 to $177,000</td><td data-label="Joint return">$282,001 to $354,000</td><td class="num" data-label="Part B total / month">$418.80</td><td class="num" data-label="Part D add-on / month">+$39.70</td><td class="num" data-label="Extra per person / year">$2,989.20</td></tr>
+                <tr><td data-label="Individual return">$177,001 to $212,000</td><td data-label="Joint return">$354,001 to $424,000</td><td class="num" data-label="Part B total / month">$544.40</td><td class="num" data-label="Part D add-on / month">+$64.00</td><td class="num" data-label="Extra per person / year">$4,788.00</td></tr>
+                <tr><td data-label="Individual return">$212,001 to $499,999</td><td data-label="Joint return">$424,001 to $749,999</td><td class="num" data-label="Part B total / month">$670.00</td><td class="num" data-label="Part D add-on / month">+$88.30</td><td class="num" data-label="Extra per person / year">$6,586.80</td></tr>
+                <tr><td data-label="Individual return">$500,000 or more</td><td data-label="Joint return">$750,000 or more</td><td class="num" data-label="Part B total / month">$711.80</td><td class="num" data-label="Part D add-on / month">+$96.40</td><td class="num" data-label="Extra per person / year">$7,185.60</td></tr>
+              </tbody>
+            </table></div>
+            <p class="table-note" style="margin:0">Income is your 2025 modified adjusted gross income. Part B is the total monthly premium, including the surcharge. Source: <a href="https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles" target="_blank" rel="noopener noreferrer">CMS, 2027 Medicare Parts A &amp; B Premiums and Deductibles</a>, released November 17, 2026. &ldquo;Individual&rdquo; covers single and head of household filers. Extra per person is the Part B and Part D surcharges added together for 12 months. Each spouse enrolled in Medicare pays the surcharge. Married couples who file separately and lived together have a shorter table, shown below.</p>
+          </div>
+
+          <h2 style="margin-top:0">Check your bracket</h2>
+          <p>Enter your modified adjusted gross income to see which 2027 bracket it falls in, what the surcharge costs, and how far you are from the line above and below you. These are the 2027 amounts and the 2025 income that sets them, so use the figure from your 2025 return, or a planned income figure to see how a future year would compare.</p>
+
+          <form class="checker" id="irmaa-checker" novalidate aria-labelledby="checker-title">
+            <p class="option-label" id="checker-title" style="margin:0 0 1rem">2027 IRMAA bracket checker</p>
+            <fieldset>
+              <legend>Tax filing status</legend>
+              <div class="opts">
+                <label class="opt"><input type="radio" name="status" value="single" checked /><span>Single or head of household</span></label>
+                <label class="opt"><input type="radio" name="status" value="joint" /><span>Married filing jointly</span></label>
+                <label class="opt"><input type="radio" name="status" value="mfs" /><span>Married filing separately</span></label>
+              </div>
+              <p class="help" id="mfs-help" hidden>This applies if you lived with your spouse at any point during the year.</p>
+            </fieldset>
+            <div class="row2">
+              <div>
+                <label class="lbl" for="magi">Modified adjusted gross income</label>
+                <div class="money"><b aria-hidden="true">$</b><input type="text" id="magi" inputmode="numeric" autocomplete="off" placeholder="250,000" aria-describedby="magi-help" /></div>
+                <p class="help" id="magi-help">Adjusted gross income plus tax-exempt interest. Find AGI on the front page of Form 1040.</p>
+              </div>
+              <div id="people-wrap" hidden>
+                <label class="lbl" for="people">People enrolled in Medicare</label>
+                <select id="people"><option value="1">One spouse</option><option value="2" selected>Both spouses</option></select>
+              </div>
+            </div>
+            <label class="chk"><input type="checkbox" id="partd" checked /> Include Part D drug coverage</label>
+
+            <div class="result" id="result" role="status" aria-live="polite">
+              <p class="sub" style="margin:0">Enter your income to see where it lands.</p>
+            </div>
+          </form>
+          <p class="table-note">Illustration for education only, based on the CMS 2027 amounts. Social Security makes the actual determination using the return the IRS provides to it. Your plan&rsquo;s own Part D premium is separate and is not included.</p>
+
+          <h2>Which year&rsquo;s income counts</h2>
+          <p>IRMAA looks back two years. Social Security generally uses the most recent tax return the IRS has provided, which is usually from two tax years earlier. So income you report this year is not the income that sets this year&rsquo;s premium; it sets a premium two years from now.</p>
+          <div class="compare-wrap">
+            <table class="compare">
+              <thead><tr><th scope="col">Income year on your return</th><th scope="col">Premium year it sets</th><th scope="col">Where you can still act</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">2025</th><td data-label="Premium year it sets">2027</td><td data-label="Where you can still act">Locked in, except through an appeal after a life-changing event</td></tr>
+                <tr><th scope="row">2026</th><td data-label="Premium year it sets">2028</td><td data-label="Where you can still act">Only moves made by December 31, 2026, such as deferring a gain, harvesting losses, or a charitable distribution</td></tr>
+                <tr><th scope="row">2027</th><td data-label="Premium year it sets">2029</td><td data-label="Where you can still act">Fully open: the year to plan conversions, sales and exercises</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="warn-box">
+            <p class="option-label" style="margin:0 0 .4rem">Turning 65 soon?</p>
+            <p style="margin:0">In your first year on Medicare, usually the year you turn 65, the premium is based on income from age 63. A business sale, a large Roth conversion, or an option exercise at 63 can raise your first Medicare premiums at 65. Thresholds are adjusted each year for inflation, and CMS typically publishes the next year&rsquo;s amounts in the fall, so use today&rsquo;s lines as a guide and leave a cushion.</p>
+          </div>
+
+          <h2>What counts as income</h2>
+          <p>For IRMAA, modified adjusted gross income is your adjusted gross income plus tax-exempt interest. The items that most often cause a spike are the one-time ones:</p>
+          <ul>
+            <li><strong>Roth conversions.</strong> The converted amount is ordinary income in the year you convert.</li>
+            <li><strong>Selling a business, real estate, or appreciated stock.</strong> The whole capital gain counts, including depreciation recapture on property.</li>
+            <li><strong>Equity compensation.</strong> RSUs that vest and nonqualified options you exercise add ordinary income, and selling the shares afterward can add capital gain.</li>
+            <li><strong>Required minimum distributions</strong> from traditional IRAs and 401(k)s, which rise as balances grow.</li>
+            <li><strong>Interest and dividends,</strong> including municipal bond interest. It is tax-exempt on your return, but it is added back for IRMAA.</li>
+            <li><strong>Deferred compensation and severance</strong> paid in a single year.</li>
+          </ul>
+          <p>Qualified Roth withdrawals and most return of basis do not count, which is one reason Roth money is useful after Medicare starts.</p>
+
+          <h2>The one-dollar cliff, with an example</h2>
+          <p>Each bracket is a flat charge, not a phase-in. Using the 2027 joint amounts as a stand-in for a future year, suppose a married couple, both on Medicare, expects $215,000 of income. That is $9,000 below the first joint threshold of $224,000.</p>
+          <div class="compare-wrap">
+            <table class="compare">
+              <thead><tr><th scope="col">Roth conversion</th><th scope="col">Income</th><th scope="col">Medicare surcharge, both spouses, Part B and D</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">$9,000</th><td data-label="Income">$224,000</td><td data-label="Surcharge">$0</td></tr>
+                <tr><th scope="row">$25,000</th><td data-label="Income">$240,000</td><td data-label="Surcharge">$2,378.40 a year (2 x $1,189.20)</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>The extra $16,000 of conversion triggers $2,378 of surcharge, which works out to roughly 15% on top of the income tax on that $16,000. A smaller conversion this year and another next year would avoid it. This is an illustration; it ignores income tax and assumes both spouses are enrolled in Part B and Part D.</p>
+
+          <h2>Ways to manage a high-income year</h2>
+          <ul>
+            <li><strong>Spread large conversions and sales across years.</strong> Staying under a line in each year is often cheaper than one large year. See the <a href="resources-roth-conversion">Roth conversion guide</a>.</li>
+            <li><strong>Convert earlier when you can.</strong> Income before age 63 does not affect your first Medicare premiums; income at 63 and later does.</li>
+            <li><strong>Harvest losses to offset gains.</strong> Realized losses reduce capital gains in adjusted gross income. See <a href="resources-tax-loss-harvesting">tax-loss harvesting</a>.</li>
+            <li><strong>Use installment sales or timing for a business or property sale.</strong> Spreading gain over several years can keep each year lower. See <a href="exit-planning">exit planning</a>.</li>
+            <li><strong>Give from the right account.</strong> A qualified charitable distribution from an IRA, generally available from age 70&frac12;, keeps money out of adjusted gross income. Giving appreciated stock to charity or a donor-advised fund avoids realizing the gain. A deduction alone does not lower IRMAA income. See the <a href="daf-calculator">donor-advised fund calculator</a>.</li>
+            <li><strong>Use pre-tax contributions while you work.</strong> 401(k) deferrals and eligible HSA contributions lower adjusted gross income. See <a href="hsa-investing">HSA investing</a>.</li>
+            <li><strong>Watch municipal bonds.</strong> Their interest counts for IRMAA, so tax-exempt does not mean income-free here. See <a href="tax-equivalent-yield-calculator">tax-equivalent yield</a>.</li>
+            <li><strong>Time equity compensation.</strong> Staggering exercises and sales of company stock can keep a single year from spiking. See <a href="net-unrealized-appreciation">NUA</a> and <a href="concentrated-stock">concentrated stock strategies</a>.</li>
+          </ul>
+
+          <h2>If your income has dropped: appeals</h2>
+          <p>If your income fell because of a life-changing event, you can ask Social Security to use a more recent year. Qualifying events include marriage, divorce, the death of a spouse, stopping work or reducing hours, the loss of income-producing property, and the loss of a pension. You file Form SSA-44 with proof, such as an employer letter or a new tax return. If Social Security used the wrong return or the wrong income, you can ask for a reconsideration. Social Security explains both processes on its <a href="https://www.ssa.gov/benefits/medicare/medicare-premiums.html" target="_blank" rel="noopener noreferrer">Medicare premiums page</a>.</p>
+
+          <h2>Married filing separately</h2>
+          <p>Couples who file separate returns and lived together during the year get a much shorter ladder, with no middle steps.</p>
+          <table class="data-table stack">
+            <thead><tr><th>Income, married filing separately</th><th class="num">Part B total per month</th><th class="num">Part D add-on per month</th></tr></thead>
+            <tbody>
+              <tr><td data-label="Income">$112,000 or less</td><td class="num" data-label="Part B total / month">$209.40</td><td class="num" data-label="Part D add-on / month">$0.00</td></tr>
+              <tr><td data-label="Income">Over $112,000 and under $388,000</td><td class="num" data-label="Part B total / month">$670.00</td><td class="num" data-label="Part D add-on / month">+$88.30</td></tr>
+              <tr><td data-label="Income">$388,000 or more</td><td class="num" data-label="Part B total / month">$711.80</td><td class="num" data-label="Part D add-on / month">+$96.40</td></tr>
+            </tbody>
+          </table>
+          <p class="table-note">Source: CMS, 2027 Medicare Parts A &amp; B Premiums and Deductibles.</p>
+
+          <h2>How we plan around it</h2>
+          <p>In a retirement income plan, we project Medicare premiums next to income taxes. A Roth conversion, a stock sale, or the sale of a business is sized against the brackets two years out, and coordinated with your CPA so that the tax return and the Medicare bill are planned together.</p>
+
+          <h2>Frequently asked questions</h2>
+          <div class="faq-item"><h3>What is IRMAA?</h3><p>IRMAA stands for income-related monthly adjustment amount. It is an extra charge added to your Medicare Part B premium and your Part D drug plan premium if your modified adjusted gross income is above set thresholds. CMS says roughly 9% of people with Part B pay it. The thresholds are adjusted each year.</p></div>
+          <div class="faq-item"><h3>What are the 2027 IRMAA brackets?</h3><p>For 2027, IRMAA starts when 2025 modified adjusted gross income is above $112,000 on an individual return or above $224,000 on a joint return. The standard Part B premium is $209.40 a month. The highest bracket, at $500,000 or more for individuals and $750,000 or more for joint filers, pays $711.80 a month for Part B plus a $96.40 Part D surcharge. The full table is on this page and comes from the CMS fact sheet released November 17, 2026.</p></div>
+          <div class="faq-item"><h3>Which year's income sets my 2027 Medicare premiums?</h3><p>Your 2025 tax return. Social Security generally uses the most recent return the IRS has provided, which is usually from two years earlier. By the same rule, your 2026 income sets your 2028 premiums, and your 2027 income sets your 2029 premiums. In your first year on Medicare, usually the year you turn 65, the premium is based on income from age 63.</p></div>
+          <div class="faq-item"><h3>Is IRMAA a cliff or does it phase in?</h3><p>It is a cliff. Each bracket is a flat surcharge, so one dollar of income over a threshold moves you into the next bracket for the whole year. That is why a Roth conversion, a business sale, or an option exercise that lands a few thousand dollars over a line can cost far more in premiums than the dollars over the line would suggest.</p></div>
+          <div class="faq-item"><h3>What income counts toward IRMAA?</h3><p>Modified adjusted gross income for IRMAA is your adjusted gross income plus tax-exempt interest. That includes Roth conversions, capital gains from selling stock, real estate, or a business, required minimum distributions, pensions, interest and dividends, and exercised stock options. Municipal bond interest counts even though it is federally tax-exempt. Qualified Roth withdrawals do not count.</p></div>
+          <div class="faq-item"><h3>Does a donor-advised fund lower my IRMAA?</h3><p>Usually not directly. IRMAA looks at adjusted gross income, and an itemized charitable deduction is taken after that line, so it does not lower it. Two charitable moves can help: a qualified charitable distribution from an IRA, which is generally available from age 70&frac12; and keeps that money out of adjusted gross income, and giving appreciated stock instead of selling it, which keeps the gain from being reported at all.</p></div>
+          <div class="faq-item"><h3>Can I appeal an IRMAA decision?</h3><p>Yes. If your income dropped because of a life-changing event, such as retirement or reduced work hours, marriage, divorce, or the death of a spouse, you can ask Social Security to use a more recent year's income by filing Form SSA-44. If you believe Social Security used the wrong income or tax year, you can request a reconsideration. Bring documents that show your actual income.</p></div>
+        </article>
+
+        <aside style="align-self:start;background:white;border:1px solid rgba(26,94,168,.12);border-radius:10px;padding:1.5rem;box-shadow:0 8px 24px rgba(15,23,36,.04)">
+          <p class="option-label">Every year</p>
+          <h2 style="font-size:1.4rem;margin:0 0 1rem">IRMAA checklist</h2>
+          <ol style="padding-left:1.2rem;margin:0;list-style:decimal">
+            <li style="font-size:.88rem;line-height:1.65;margin:.5rem 0">Find your adjusted gross income, then add tax-exempt interest.</li>
+            <li style="font-size:.88rem;line-height:1.65;margin:.5rem 0">Compare it to the brackets and note how far you are from the next line.</li>
+            <li style="font-size:.88rem;line-height:1.65;margin:.5rem 0">List one-time income: sales, conversions, vesting, exercises, bonuses.</li>
+            <li style="font-size:.88rem;line-height:1.65;margin:.5rem 0">Decide whether to spread or time the income across years.</li>
+            <li style="font-size:.88rem;line-height:1.65;margin:.5rem 0">If a life-changing event cut your income, gather documents for Form SSA-44.</li>
+            <li style="font-size:.88rem;line-height:1.65;margin:.5rem 0">Re-check when CMS publishes next year&rsquo;s amounts in the fall.</li>
+          </ol>
+          <p style="font-size:.8rem;line-height:1.65;margin:1rem 0 0;color:#65748A">Educational information only; not tax, legal, or Medicare advice. Brackets change every year. Confirm your own situation with Social Security and a tax professional.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section style="padding:3.25rem 0;background:white">
+      <div class="max-w-4xl mx-auto px-6 lg:px-10">
+        <h2 style="margin-top:0">Learn more</h2>
+        <ul>
+          <li><a href="https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles" target="_blank" rel="noopener noreferrer">CMS: 2027 Medicare Parts A &amp; B premiums and deductibles</a></li>
+          <li><a href="https://www.ssa.gov/benefits/medicare/medicare-premiums.html" target="_blank" rel="noopener noreferrer">Social Security: Medicare premiums and income-related adjustments</a></li>
+          <li><a href="resources-roth-conversion">Roth conversion guide</a></li>
+          <li><a href="resources-tax-loss-harvesting">Tax-loss harvesting</a></li>
+          <li><a href="daf-calculator">Donor-advised fund calculator</a></li>
+          <li><a href="exit-planning">Exit planning for business owners</a></li>
+          <li><a href="rule-of-55">The Rule of 55</a></li>
+          <li><a href="retirement-planning">Retirement planning at Rubiq Financial Partners</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section style="padding:3.5rem 0;background:linear-gradient(155deg,#0F1724 0%,#133F73 60%,#1A5EA8 100%);text-align:center">
+      <div class="max-w-3xl mx-auto px-6 lg:px-10">
+        <p style="font-size:.7rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#D4AE6A;margin:0 0 .75rem">Near a Medicare bracket?</p>
+        <h2 style="font-family:'Playfair Display',Georgia,serif;color:white;font-size:clamp(1.7rem,3.8vw,2.5rem);margin:0 0 1rem">Know what a high-income year will cost before you have one.</h2>
+        <p style="font-size:.95rem;line-height:1.75;color:rgba(255,255,255,.75);font-weight:300;margin:0 auto 1.5rem;max-width:620px">We size Roth conversions, stock sales and business sales against the Medicare brackets two years out, and coordinate with your CPA.</p>
+        <a class="focus-link" href="contact?topic=irmaa-planning" onclick="return gtag_report_conversion(this.href)" style="display:inline-block;background:#C49A5A;color:#0F1724;padding:.85rem 1.4rem;border-radius:4px;text-decoration:none;font-size:.78rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase">Schedule a call</a>
+      </div>
+    </section>
+  </main>
+
+  <footer style="background:#0F1724;padding:1.5rem 0;color:rgba(255,255,255,.55)">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10 flex flex-col md:flex-row items-center justify-between gap-4">
+      <a href="../"><img src="../Brand_assets/Rubiq Financial Partners Logo - FINAL2 - Horizontal -White.png" alt="Rubiq Financial Partners" width="180" height="40" style="width:180px;height:auto" loading="lazy" /></a>
+      <p style="font-size:.72rem;text-align:center;line-height:1.6;margin:0">© 2026 Rubiq Financial Partners. Investment advisory services offered through Wealthcare Capital Partners, LLC, dba Rubiq Financial Partners, an SEC-registered investment adviser. Securities offered through LPL Financial, Member FINRA/SIPC. Wealthcare and Rubiq Financial Partners are separate entities from LPL Financial.<br />This page is for educational purposes and is not tax, legal, or investment advice.</p>
+      <a class="nav-link focus-link" href="insights">All Resources</a>
+    </div>
+  </footer>
+<!-- Sticky Mobile CTA -->
+<a id="sticky-mobile-cta" href="contact"
+   style="display:none;position:fixed;bottom:-60px;left:1rem;right:1rem;z-index:9998;
+          background:linear-gradient(135deg,#C49A5A 0%,#D4AE6A 100%);
+          color:#0F1724;text-align:center;
+          font-family:'Inter',sans-serif;font-size:0.9375rem;font-weight:600;
+          letter-spacing:0.04em;text-transform:uppercase;text-decoration:none;
+          padding:1rem;border-radius:6px;
+          box-shadow:0 -2px 16px rgba(0,0,0,0.25),0 4px 12px rgba(196,154,74,0.35);
+          transition:bottom 0.3s cubic-bezier(0.4,0,0.2,1);" onclick="return gtag_report_conversion(this.href)">
+  Schedule a Call
+</a>
+<style>
+  @media(min-width:768px){ #sticky-mobile-cta{display:none!important;} }
+</style>
+<script>
+(function(){
+  var cta=document.getElementById('sticky-mobile-cta');
+  if(!cta)return;
+  if(window.innerWidth<768) cta.style.display='block';
+  window.addEventListener('scroll',function(){
+    if(window.innerWidth>=768)return;
+    cta.style.display='block';
+    cta.style.bottom=window.scrollY>100?'1rem':'-60px';
+  },{passive:true});
+  window.addEventListener('resize',function(){
+    cta.style.display=window.innerWidth<768?'block':'none';
+  });
+})();
+</script>
+
+<script>
+(function(){
+  /* CMS 2027 amounts (fact sheet released Nov 17, 2026). Row: [upper bound, upper is inclusive, Part B total, Part B surcharge, Part D surcharge] */
+  var ROWS = {
+    single:[[112000,true,209.40,0,0],[141000,true,293.10,83.70,15.40],[177000,true,418.80,209.40,39.70],[212000,true,544.40,335.00,64.00],[500000,false,670.00,460.60,88.30],[Infinity,false,711.80,502.40,96.40]],
+    joint:[[224000,true,209.40,0,0],[282000,true,293.10,83.70,15.40],[354000,true,418.80,209.40,39.70],[424000,true,544.40,335.00,64.00],[750000,false,670.00,460.60,88.30],[Infinity,false,711.80,502.40,96.40]],
+    mfs:[[112000,true,209.40,0,0],[388000,false,670.00,460.60,88.30],[Infinity,false,711.80,502.40,96.40]]
+  };
+  var usd0 = new Intl.NumberFormat('en-US',{style:'currency',currency:'USD',maximumFractionDigits:0});
+  var usd2 = new Intl.NumberFormat('en-US',{style:'currency',currency:'USD',minimumFractionDigits:2,maximumFractionDigits:2});
+  var form = document.getElementById('irmaa-checker');
+  if(!form) return;
+  var magi = document.getElementById('magi'), partd = document.getElementById('partd'),
+      people = document.getElementById('people'), peopleWrap = document.getElementById('people-wrap'),
+      mfsHelp = document.getElementById('mfs-help'), out = document.getElementById('result');
+
+  function status(){ return form.querySelector('input[name="status"]:checked').value; }
+  function label(rows, i){
+    var cur = rows[i], prev = rows[i-1];
+    if(i === 0) return usd0.format(cur[0]) + ' or less';
+    if(!isFinite(cur[0])) return usd0.format(prev[1] ? prev[0] + 1 : prev[0]) + ' or more';
+    return usd0.format(prev[1] ? prev[0] + 1 : prev[0]) + ' to ' + usd0.format(cur[1] ? cur[0] : cur[0] - 1);
+  }
+  function fits(r, v){ return r[1] ? v <= r[0] : v < r[0]; }
+
+  function render(){
+    var s = status(), rows = ROWS[s];
+    peopleWrap.hidden = s !== 'joint';
+    mfsHelp.hidden = s !== 'mfs';
+    var raw = magi.value.replace(/[^0-9.]/g,'');
+    var v = parseFloat(raw);
+    if(!raw || isNaN(v)){
+      out.innerHTML = '<p class="sub" style="margin:0">Enter your income to see where it lands.</p>';
+      return;
+    }
+    v = Math.min(Math.round(v), 1000000000);
+    var idx = 0;
+    while(!fits(rows[idx], v)) idx++;
+    var r = rows[idx], n = (s === 'joint') ? parseInt(people.value, 10) : 1;
+    var d = partd.checked ? r[4] : 0;
+    var perPerson = (r[3] + d) * 12, total = perPerson * n;
+
+    var head, sub;
+    if(idx === 0){
+      head = 'No IRMAA surcharge';
+      sub = 'At ' + usd0.format(v) + ', you are in the standard bracket. You pay the standard Part B premium of ' + usd2.format(r[2]) + ' a month.';
+    } else {
+      head = usd2.format(total) + ' a year in surcharges';
+      sub = 'At ' + usd0.format(v) + ', you are in bracket ' + (idx + 1) + ' of ' + rows.length + '. Part B costs ' + usd2.format(r[2]) + ' a month' + (partd.checked ? ', plus a Part D surcharge of ' + usd2.format(r[4]) + ' a month' : '') + (n > 1 ? ', for each of two spouses' : '') + '.';
+    }
+
+    var room, drop = '';
+    if(isFinite(r[0])){
+      var left = r[1] ? r[0] - v : r[0] - v - 1;
+      room = '<div><strong>' + usd0.format(Math.max(left,0)) + '</strong>of additional income before the next bracket</div>';
+    } else {
+      room = '<div><strong>Top bracket</strong>there is no higher bracket</div>';
+    }
+    if(idx > 0){
+      var p = rows[idx-1], over = p[1] ? v - p[0] : v - p[0] + 1;
+      var pPer = (p[3] + (partd.checked ? p[4] : 0)) * 12 * n;
+      drop = '<div><strong>' + usd0.format(over) + '</strong>over the line below you. Getting under it would save ' + usd2.format(total - pPer) + ' a year.</div>';
+    } else {
+      drop = '<div><strong>Standard bracket</strong>there is no lower bracket</div>';
+    }
+
+    var ladder = rows.map(function(row, i){
+      var cur = (i === idx);
+      var cost = (row[3] + (partd.checked ? row[4] : 0)) * 12 * n;
+      return '<li' + (cur ? ' aria-current="true"' : '') + '><span>' + label(rows, i) + (cur ? '<span class="tag">Your bracket</span>' : '') + '</span><span class="amt">' + (cost ? usd2.format(cost) + ' a year' : 'No surcharge') + '</span></li>';
+    }).join('');
+
+    out.innerHTML =
+      '<p class="big">' + head + '</p><p class="sub">' + sub + '</p>' +
+      '<dl><dt>Part B premium per month</dt><dd>' + usd2.format(r[2]) + '</dd>' +
+      '<dt>Part D surcharge per month</dt><dd>' + (partd.checked ? usd2.format(r[4]) : 'Not included') + '</dd></dl>' +
+      '<div class="distance">' + drop + room + '</div>' +
+      '<ul class="ladder" aria-label="2027 IRMAA brackets">' + ladder + '</ul>';
+  }
+
+  magi.addEventListener('input', function(){
+    var digits = magi.value.replace(/[^0-9]/g,'');
+    magi.value = digits ? Number(digits).toLocaleString('en-US') : '';
+    render();
+  });
+  form.addEventListener('change', render);
+  form.addEventListener('submit', function(e){ e.preventDefault(); render(); });
+  render();
+})();
+</script>
+</body>
+</html>
